@@ -1,4 +1,4 @@
-# CHIP-8 Emulator
+# CHIP-8 Emulator (2019)
 
 A simple emulator for the CHIP-8.
 
